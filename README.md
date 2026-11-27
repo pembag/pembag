@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/pembag">
+<a href="https://github.com/pembag?tab=repositories">
   <img src="https://img.shields.io/badge/Projects%20%26%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects & Code"/>
 </a>
 
