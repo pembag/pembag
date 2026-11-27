@@ -20,8 +20,6 @@
   <img src="https://img.shields.io/badge/Projects%20%26%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects & Code"/>
 </a>
 
-&nbsp;&nbsp;
-
 <a href="https://www.linkedin.com/in/pembag">
   <img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's Connect"/>
 </a>
