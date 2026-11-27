@@ -36,17 +36,6 @@ I’m a **Full-Stack Software Engineer with 6+ years of experience** building an
 
 My engineering experience spans the full application lifecycle — from **backend services and secure APIs** to **frontend applications, databases, cloud infrastructure, and CI/CD pipelines**.
 
-### What I Bring
-
-| Area                      | Experience                                                          |
-| ------------------------- | ------------------------------------------------------------------- |
-| **Backend Engineering**   | Java, Spring Boot, Spring Security, REST APIs, Python, Node.js      |
-| **Frontend Engineering**  | React.js, JavaScript, TypeScript, Angular                           |
-| **Cloud & DevOps**        | AWS, Docker, Kubernetes, CI/CD                                      |
-| **Data & Messaging**      | PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Kafka, Redis        |
-| **Architecture**          | Microservices, Event-Driven Systems, API Integration, MVC           |
-| **Engineering Practices** | Secure Development, Testing, Code Quality, Debugging, Agile, Collaboration |
-
 ---
 
 ## 🧰 Technical Stack
@@ -110,6 +99,13 @@ My engineering experience spans the full application lifecycle — from **backen
 My focus is on building software that is:
 
 **Scalable → Secure → Maintainable → Observable → Reliable**
+
+---
+
+## 💡 Engineering Principles
+
+> ### **"Make it work. Make it right. Make it better."**
+> > ### **"Keep It Simple Silly"**
 
 ---
 
@@ -189,55 +185,18 @@ A personal recipe website built to practice fundamental web development and depl
 
 ---
 
-## 💡 Engineering Principles
-
-> ### **"Make it work. Make it right. Make it better."**
-
-I believe good software engineering is an iterative process:
-
-```text
-Understand the problem
-        ↓
-Design the solution
-        ↓
-Build with purpose
-        ↓
-Test & validate
-        ↓
-Measure & observe
-        ↓
-Refactor & improve
-```
-
-### My Development Mindset
-
-**Readable code > clever code**
-
-**Simple design > unnecessary complexity**
-
-**Automation > repetitive work**
-
-**Tests > assumptions**
-
-**Continuous improvement > perfection**
-
----
-
 ## 🔍 What I'm Interested In
 
 ```text
 ┌─────────────────────────────────────────────────────┐
-│                                                     │
-│  ▸ Full-Stack Software Engineering                 │
+│  ▸ Full-Stack Software Engineering                  │
 │  ▸ Backend & Distributed Systems                    │
 │  ▸ Microservices Architecture                       │
 │  ▸ Cloud-Native Development                         │
 │  ▸ Secure API Development                           │
 │  ▸ Event-Driven Architecture                        │
-│  ▸ Data & Integration Engineering                   │
 │  ▸ CI/CD & Developer Productivity                   │
 │  ▸ Scalable & Maintainable Software                 │
-│                                                     │
 └─────────────────────────────────────────────────────┘
 ```
 
@@ -269,21 +228,7 @@ I'm continuously expanding my engineering toolkit, with particular interest in:
 **System Design** · **Distributed Systems** · **Cloud Architecture** · **AI-Assisted Development** · **Advanced React** · **Scalable Backend Systems** · **Software Architecture**
 
 ```text
-Learn
-  ↓
-Practice
-  ↓
-Build
-  ↓
-Break
-  ↓
-Debug
-  ↓
-Understand
-  ↓
-Improve
-  ↓
-Share
+Learn -> Practice -> Build -> Break -> Debug ->  Understand -> Improve -> Share
 ```
 
 ---
@@ -296,7 +241,6 @@ I like understanding:
 
 * **Why** the system needs to exist
 * **How** different components communicate
-* **Where** bottlenecks and failure points can occur
 * **How** to make systems easier to maintain
 * **How** developers can collaborate effectively
 * **How** to turn complex requirements into simple solutions
@@ -325,7 +269,7 @@ If you're interested in **software engineering, system design, cloud technologie
 
 <div align="center">
 
-### ⚡ **Build software that solves real problems.**
+### ⚡ **Build software to solve problems.**
 
 <br/>
 
